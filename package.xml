@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>rfc_tools</name>
+  <version>0.0.0</version>
+  <description>Variable tools</description>
+  <maintainer email="inoue.kunkun3104@gmail.com">Satoshi Inoue</maintainer>
+  <license>Apache-2</license>
+
+  <depend>booster_msgs</depend>
+  <depend>vision_interface</depend>
+  <depend>futbol_msgs</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
